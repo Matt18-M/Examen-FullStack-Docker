@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Express</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            margin: 0;
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1e293b;
+        }
+
+        .catalogo {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .producto {
+            background: white;
+            padding: 25px;
+            width: 200px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #0002;
+        }
+
+        .producto h2 {
+            color: #2563eb;
+        }
+
+        .precio {
+            font-size: 20px;
+            font-weight: bold;
+            color: #16a34a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Catálogo Express</h1>
+
+    <p>Bienvenido a nuestra tienda. Encuentra productos de calidad a excelentes precios.</p>
+
+    <div class="catalogo">
+
+        <div class="producto">
+            <h2>Audífonos Bluetooth</h2>
+            <p>Sonido de alta calidad.</p>
+            <p class="precio">$25.00</p>
+        </div>
+
+        <div class="producto">
+            <h2>Mouse inalámbrico</h2>
+            <p>Comodidad y precisión.</p>
+            <p class="precio">$15.00</p>
+        </div>
+
+        <div class="producto">
+            <h2>Teclado mecánico</h2>
+            <p>Ideal para trabajar y jugar.</p>
+            <p class="precio">$45.00</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
